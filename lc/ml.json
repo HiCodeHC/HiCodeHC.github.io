@@ -1,5 +1,5 @@
 {
-  "updated": 1796549672190,
+  "updated": 1796736920058,
   "items": {
     "B3834": {
       "file": "explain-B3834.txt",
@@ -11,6 +11,12 @@
       "file": "explain-B3835.txt",
       "title": "[GESP202303 一级] 每月天数",
       "ts": 1796549672190,
+      "by": "cyrcyrgo"
+    },
+    "P5719": {
+      "file": "explain-P5719.txt",
+      "title": "【深基4.例3】分类平均",
+      "ts": 1796736920058,
       "by": "cyrcyrgo"
     }
   }

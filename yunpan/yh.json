@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-25T08:29:25.577Z",
+  "updated": "2026-12-10T04:37:16.173Z",
   "users": [
     {
       "name": "neomiller",
@@ -29,6 +29,15 @@
       "n": "pAzeEbtMP6MPuhIV",
       "c": "oarY//CcO+Vo6gS/SQDPUzzJT0gpdjj/N3fsVx88DokxKKLAiKlryzw9huwXWJVp9KNa3u5sy7c=",
       "createdAt": "2026-11-25T08:29:23.020Z"
+    },
+    {
+      "name": "cs",
+      "role": "user",
+      "it": 210000,
+      "s": "Dzp97TOcYaWkfb100v3dpw==",
+      "n": "ycnQ/gdd1R4cUCou",
+      "c": "AmqZH5WjiXuNuzazchZasBx5815z80pNpcysOuwDiPZydOxO29lNIEfItuKhN1fHYGbykx1orAQ=",
+      "createdAt": "2026-12-10T04:37:15.209Z"
     }
   ]
 }

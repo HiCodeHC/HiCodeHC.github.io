@@ -1,5 +1,5 @@
 {
-  "updated": 1796877023452,
+  "updated": 1796877082964,
   "items": {
     "B3834": {
       "file": "explain-B3834.txt",
@@ -29,6 +29,12 @@
       "file": "explain-B4496.txt",
       "title": "[GESP202603 一级] 数字替换",
       "ts": 1796877023452,
+      "by": "cyrcyrgo"
+    },
+    "B4469": {
+      "file": "explain-B4469.txt",
+      "title": "[山西编程未来星 2025] 回形座位 / seat",
+      "ts": 1796877082964,
       "by": "cyrcyrgo"
     }
   }

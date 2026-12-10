@@ -1,5 +1,5 @@
 {
-  "updated": 1796868150077,
+  "updated": 1796877023452,
   "items": {
     "B3834": {
       "file": "explain-B3834.txt",
@@ -23,6 +23,12 @@
       "file": "explain-B4494.txt",
       "title": "[语言月赛 202602] 弹珠方阵",
       "ts": 1796868150077,
+      "by": "cyrcyrgo"
+    },
+    "B4496": {
+      "file": "explain-B4496.txt",
+      "title": "[GESP202603 一级] 数字替换",
+      "ts": 1796877023452,
       "by": "cyrcyrgo"
     }
   }

@@ -55,8 +55,19 @@
       "zipSize": 3957206,
       "enc": "AES-256",
       "at": "2026-11-25T13:21:03.904Z"
+    },
+    {
+      "kind": "local",
+      "name": "视频.mp4",
+      "stored": "视频.mp4.zip",
+      "path": "yunpan/neomiller/视频.mp4.zip",
+      "folder": "",
+      "size": 20213825,
+      "zipSize": 20061519,
+      "enc": "AES-256",
+      "at": "2026-12-11T09:55:40.784Z"
     }
   ],
   "createdAt": "2026-10-29T01:19:13.514Z",
-  "updated": "2026-11-25T13:21:03.904Z"
+  "updated": "2026-12-11T09:55:40.784Z"
 }

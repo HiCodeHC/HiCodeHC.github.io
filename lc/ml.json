@@ -1,5 +1,5 @@
 {
-  "updated": 1797078174579,
+  "updated": 1797079310391,
   "items": {
     "B3834": {
       "file": "explain-B3834.txt",
@@ -48,6 +48,12 @@
       "title": "[GESP202606 一级] 交税",
       "ts": 1797078174579,
       "by": "cyrcyrgo"
+    },
+    "P1009": {
+      "file": "explain-P1009.txt",
+      "title": "[NOIP 1998 普及组] 阶乘之和",
+      "ts": 1797079310391,
+      "by": "neomiller"
     }
   }
 }

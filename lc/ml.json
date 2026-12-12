@@ -1,5 +1,5 @@
 {
-  "updated": 1796877626493,
+  "updated": 1797078174579,
   "items": {
     "B3834": {
       "file": "explain-B3834.txt",
@@ -42,6 +42,12 @@
       "title": "[GESP202603 一级] 交朋友",
       "ts": 1796877626493,
       "by": "cs"
+    },
+    "B4552": {
+      "file": "explain-B4552.txt",
+      "title": "[GESP202606 一级] 交税",
+      "ts": 1797078174579,
+      "by": "cyrcyrgo"
     }
   }
 }

@@ -1,0 +1,90 @@
+## 题意概括
+
+输入一个正整数 $n$（$1 \le n \le 50$），要求计算 $S = 1! + 2! + \cdots + n!$ 并输出。由于 $n$ 最大到 50，$50!$ 远超 `long long` 范围，必须使用高精度运算。
+
+## 思路分析
+
+**暴力想法**：直接用 `long long` 计算每个阶乘再累加。但 $20!$ 就已经超过 `long long` 上限（约 $9.2\times10^{18}$），$50!$ 有 65 位数字，必然溢出，所以不可行。
+
+**正解思路**：用数组模拟高精度整数，实现「高精度乘低精度」和「高精度加高精度」两种操作。
+
+关键观察：计算 $i!$ 时不需要从头乘，可以利用 $i! = (i-1)! \times i$。于是维护一个高精度变量 `fact` 表示当前阶乘，一个高精度变量 `sum` 表示累加和，循环 $i$ 从 1 到 $n$：
+
+- `fact = fact * i`（高精度乘单精度整数）
+- `sum = sum + fact`（高精度加法）
+
+每次乘法只需把 `fact` 的每一位乘以 $i$ 并处理进位；加法同理。单次操作复杂度为 $O(L)$，$L$ 为位数（约 65），总复杂度 $O(nL)$，完全够用。
+
+## 实现步骤
+
+1. **存储方式**：用 `vector<int>` 或定长数组存各位数字，**低位在前**（下标 0 是个位），方便进位。
+2. **高精度乘单精度**：遍历每一位 `a[j] *= x`，再从低位到高位统一处理进位 `a[j+1] += a[j]/10; a[j] %= 10;`，最后去掉多余前导零（或保留有效长度）。
+3. **高精度加高精度**：逐位相加并处理进位，注意两个数长度可能不同，取较长者作为循环上界。
+4. **主循环**：初始化 `fact = {1}`，`sum = {0}`；对 $i=1\ldots n$ 依次执行乘法和加法。
+5. **输出**：从高位到低位逆序输出 `sum`。
+
+## 参考代码
+
+```cpp
+#include <bits/stdc++.h>
+using namespace std;
+
+// 高精度数：低位在前，例如 123 存为 {3,2,1}
+typedef vector<int> BigInt;
+
+// 高精度乘单精度整数 x
+void mul(BigInt &a, int x) {
+    int carry = 0;
+    for (int i = 0; i < (int)a.size(); i++) {
+        int cur = a[i] * x + carry;
+        a[i] = cur % 10;
+        carry = cur / 10;
+    }
+    while (carry) {          // 处理剩余进位
+        a.push_back(carry % 10);
+        carry /= 10;
+    }
+}
+
+// 高精度加：a = a + b
+void add(BigInt &a, const BigInt &b) {
+    int carry = 0;
+    int n = max(a.size(), b.size());
+    a.resize(n, 0);
+    for (int i = 0; i < n; i++) {
+        int cur = a[i] + (i < (int)b.size() ? b[i] : 0) + carry;
+        a[i] = cur % 10;
+        carry = cur / 10;
+    }
+    if (carry) a.push_back(carry);
+}
+
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+    int n;
+    cin >> n;
+
+    BigInt fact = {1};   // 当前阶乘，初始 0! = 1
+    BigInt sum  = {0};   // 累加和
+
+    for (int i = 1; i <= n; i++) {
+        mul(fact, i);    // fact = i!
+        add(sum, fact);  // sum += i!
+    }
+
+    // 逆序输出（高位在前）
+    for (int i = (int)sum.size() - 1; i >= 0; i--)
+        cout << sum[i];
+    cout << "\n";
+    return 0;
+}
+```
+
+## 易错点
+
+1. **数据类型溢出**：不要用 `long long` 直接算阶乘，$n=50$ 时结果有 65 位，必须高精度。
+2. **进位处理不完整**：乘法中 `carry` 可能不止一位（如乘以较大的 $i$），要用 `while` 循环把剩余进位逐位压入数组，不能只加一次。
+3. **加法长度不一致**：两个高精度数长度不同时，循环上界要取 `max`，短的一方缺位按 0 处理，否则会漏加或越界。
+4. **输出顺序**：数组是低位在前存储，输出时必须从 `size()-1` 到 0 逆序打印，否则数字会反。

@@ -1,5 +1,5 @@
 {
-  "updated": 1797079310391,
+  "updated": 1797080329212,
   "items": {
     "B3834": {
       "file": "explain-B3834.txt",
@@ -54,6 +54,12 @@
       "title": "[NOIP 1998 普及组] 阶乘之和",
       "ts": 1797079310391,
       "by": "neomiller"
+    },
+    "P5720": {
+      "file": "explain-P5720.txt",
+      "title": "【深基4.例4】一尺之棰",
+      "ts": 1797080329212,
+      "by": "cyrcyrgo"
     }
   }
 }

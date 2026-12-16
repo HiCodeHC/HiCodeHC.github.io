@@ -1,5 +1,5 @@
 {
-  "updated": 1797080329212,
+  "updated": 1797410951032,
   "items": {
     "B3834": {
       "file": "explain-B3834.txt",
@@ -59,6 +59,12 @@
       "file": "explain-P5720.txt",
       "title": "【深基4.例4】一尺之棰",
       "ts": 1797080329212,
+      "by": "cyrcyrgo"
+    },
+    "B3840": {
+      "file": "explain-B3840.txt",
+      "title": "[GESP202306 二级] 找素数",
+      "ts": 1797410951032,
       "by": "cyrcyrgo"
     }
   }

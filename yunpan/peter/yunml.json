@@ -23,8 +23,19 @@
       "zipSize": 386,
       "enc": "AES-256",
       "at": "2026-11-25T08:25:40.748Z"
+    },
+    {
+      "kind": "local",
+      "name": "壁纸.jpg",
+      "stored": "壁纸.jpg.zip",
+      "path": "yunpan/peter/壁纸.jpg.zip",
+      "folder": "",
+      "size": 675039,
+      "zipSize": 637937,
+      "enc": "AES-256",
+      "at": "2026-12-19T10:02:28.939Z"
     }
   ],
   "createdAt": "2026-11-18T09:35:20.834Z",
-  "updated": "2026-11-25T08:25:40.748Z"
+  "updated": "2026-12-19T10:02:28.939Z"
 }

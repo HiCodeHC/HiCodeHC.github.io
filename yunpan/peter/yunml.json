@@ -22,20 +22,8 @@
       "zipSize": 637937,
       "enc": "AES-256",
       "at": "2026-12-19T10:02:28.939Z"
-    },
-    {
-      "kind": "link",
-      "id": "my2j1l32gu1r2i",
-      "name": "5294c11cb3ed6be81d6f855f42b0bfb8.webm",
-      "path": "",
-      "url": "https://public.ysjf.com/mediastorm/banner/5294c11cb3ed6be81d6f855f42b0bfb8.webm",
-      "folder": "",
-      "size": 8247377,
-      "zip": 0,
-      "external": 1,
-      "at": "2026-12-25T05:05:28.574Z"
     }
   ],
   "createdAt": "2026-11-18T09:35:20.834Z",
-  "updated": "2026-12-25T05:05:28.575Z"
+  "updated": "2026-12-25T05:06:07.489Z"
 }

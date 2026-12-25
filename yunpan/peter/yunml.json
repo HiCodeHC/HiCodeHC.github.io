@@ -2,18 +2,6 @@
   "version": 1,
   "files": [
     {
-      "kind": "link",
-      "id": "mwrnh31ivhcc3b",
-      "name": "lf4w31tck6d",
-      "path": "",
-      "url": "https://c.wss.ink/f/lf4w31tck6d",
-      "folder": "",
-      "size": 0,
-      "zip": 0,
-      "external": 1,
-      "at": "2026-11-22T09:44:19.878Z"
-    },
-    {
       "kind": "local",
       "name": "未命名1.cpp",
       "stored": "未命名1.cpp.zip",
@@ -37,5 +25,5 @@
     }
   ],
   "createdAt": "2026-11-18T09:35:20.834Z",
-  "updated": "2026-12-25T05:03:01.832Z"
+  "updated": "2026-12-25T05:03:22.444Z"
 }
